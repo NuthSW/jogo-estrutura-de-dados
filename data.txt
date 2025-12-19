@@ -1,0 +1,8 @@
+C U(çí u): vida=0, vitorias=1, distancia=196, dano=110
+Fire ball: vida=0, vitorias=0, distancia=100, dano=0
+Garfield: vida=10, vitorias=1, distancia=273, dano=80
+Jeboia: vida=0, vitorias=0, distancia=342, dano=40
+Killer: vida=50, vitorias=1, distancia=491, dano=160
+Mambira: vida=0, vitorias=0, distancia=190, dano=40
+Silvio Santos: vida=0, vitorias=2, distancia=351, dano=200
+Sweetie: vida=0, vitorias=0, distancia=140, dano=0
